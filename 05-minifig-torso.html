@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Проєкт LEGO-чоловічок. Етап 2: Тулуб — Уроки FreeCAD українською</title>
-  <meta name="description" content="Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати фігуру ламаною, робити деталь порожнистою інструментом «Товщина» і вирізати отвори…">
+  <meta name="description" content="Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати лінію з точною довжиною, будувати трапецію ламаною, робити деталь порожнистою…">
   <link rel="canonical" href="https://valik31.github.io/FreeCAD_TASK_UA/05-minifig-torso.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="uk_UA">
   <meta property="og:site_name" content="Уроки FreeCAD українською">
   <meta property="og:title" content="Проєкт LEGO-чоловічок. Етап 2: Тулуб — Уроки FreeCAD українською">
-  <meta property="og:description" content="Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати фігуру ламаною, робити деталь порожнистою інструментом «Товщина» і вирізати отвори…">
+  <meta property="og:description" content="Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати лінію з точною довжиною, будувати трапецію ламаною, робити деталь порожнистою…">
   <meta property="og:url" content="https://valik31.github.io/FreeCAD_TASK_UA/05-minifig-torso.html">
   <meta property="og:image" content="https://valik31.github.io/FreeCAD_TASK_UA/minifig-torso.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap">
   <link rel="stylesheet" href="style.css?v=d3d36d5b">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Проєкт LEGO-чоловічок. Етап 2: Тулуб", "url": "https://valik31.github.io/FreeCAD_TASK_UA/05-minifig-torso.html", "inLanguage": "uk", "description": "Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати фігуру ламаною, робити деталь порожнистою інструментом «Товщина» і вирізати отвори…", "educationalLevel": "Старша школа", "learningResourceType": "Відеоурок та інструкція", "isPartOf": {"@type": "WebSite", "name": "Уроки FreeCAD українською", "url": "https://valik31.github.io/FreeCAD_TASK_UA/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Проєкт LEGO-чоловічок. Етап 2: Тулуб", "url": "https://valik31.github.io/FreeCAD_TASK_UA/05-minifig-torso.html", "inLanguage": "uk", "description": "Проєкт LEGO-чоловічок. Етап 2: Тулуб: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати лінію з точною довжиною, будувати трапецію ламаною, робити деталь порожнистою…", "educationalLevel": "Старша школа", "learningResourceType": "Відеоурок та інструкція", "isPartOf": {"@type": "WebSite", "name": "Уроки FreeCAD українською", "url": "https://valik31.github.io/FreeCAD_TASK_UA/"}}</script>
 </head>
 <body class="lesson" data-lesson="05-minifig-torso">
   <button class="menu-btn" aria-label="Меню">☰</button>
@@ -57,32 +57,69 @@
 <h1>Проєкт LEGO-чоловічок. Етап 2: Тулуб</h1>
 <img loading="lazy" class="preview" src="minifig-torso.jpg" alt="Готовий тулуб LEGO-чоловічка">
 <p>Продовжуємо проєкт: після голови моделюємо тулуб LEGO-чоловічка.</p>
-<p><strong>Що навчимося:</strong> малювати фігуру ламаною, робити деталь порожнистою інструментом «Товщина» і вирізати отвори одразу з двох боків.</p>
+<p><strong>Що навчимося:</strong> малювати лінію з точною довжиною, будувати трапецію ламаною, робити деталь порожнистою інструментом «Товщина» і вирізати отвори одразу з двох боків.</p>
 <h2 id="відео">Відео</h2>
-<div class="video-placeholder">🎬 Відео скоро з'явиться</div>
+<div class="video">
+  <iframe loading="lazy" title="Відеоурок" src="https://www.youtube.com/embed/cC8MmysXDqM" allowfullscreen></iframe>
+</div>
+<p class="video-link"><a href="https://youtu.be/cC8MmysXDqM" target="_blank" rel="noopener">▶ Відкрити відео на YouTube</a></p>
 <h2 id="кроки">Кроки</h2>
-<h3 id="1-тулуб">1. Тулуб</h3>
+<h3 id="1-ескіз-тулуба">1. Ескіз тулуба</h3>
 <ol>
-<li>Відкрийте FreeCAD, виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong>, потім <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і площину <strong>XZ</strong>.</li>
-<li>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте трапецію: почніть <strong>на червоній осі X</strong>, низ і верх малюйте рівно горизонтально, останню точку з'єднайте з першою.</li>
-<li>Затисніть <strong>Ctrl</strong>, виділіть два нижні кути та <strong>зелену вісь</strong> і застосуйте <img class="ic" src="icons/symmetric.svg" alt=""><strong>симетрію</strong>. Так само зробіть для двох верхніх кутів.</li>
-<li>Задайте розміри: низ <img class="ic" src="icons/h-distance.svg" alt=""><strong>15,44 мм</strong>, верх <img class="ic" src="icons/h-distance.svg" alt=""><strong>11,36 мм</strong>, висота <img class="ic" src="icons/v-distance.svg" alt=""><strong>12,72 мм</strong>. Ескіз має стати зеленим. Вийдіть з ескізу.</li>
-<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>7,85 мм</strong> з галочкою <strong>«Симетрично до площини»</strong>.</li>
-<li>Поверніть модель низом до себе, виділіть <strong>нижню грань</strong> і застосуйте <img class="ic" src="icons/thickness.svg" alt=""><strong>Товщину</strong> <strong>1,5 мм</strong> з галочкою <strong>«Зробити товщину всередину»</strong>. Тулуб стане порожнистим.</li>
+<li>
+<p>Відкрийте FreeCAD і під час створення нового файлу виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong> (Parametric Body).</p>
+</li>
+<li>
+<p>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</p>
+</li>
+<li>
+<p>Виберіть інструмент <img class="ic" src="icons/line.svg" alt=""><strong>Лінія</strong> (режим «Точка, довжина, кут»). Клацніть <strong>на червоній осі X</strong> лівіше від центра, введіть довжину <strong>15,44 мм</strong> → Enter і кут <strong>0°</strong> → Enter. Це низ тулуба.</p>
+</li>
+<li>
+<p>Затисніть <strong>Ctrl</strong>, виділіть обидва кінці лінії та <strong>зелену вісь</strong> і застосуйте <img class="ic" src="icons/symmetric.svg" alt=""><strong>симетрію</strong>. Лінія стане по центру.</p>
+</li>
+<li>
+<p>Виберіть <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong>. Почніть із правого кінця лінії й намалюйте три сторони: вгору-ліворуч, верх (рівно горизонтально) і вниз до лівого кінця лінії.</p>
+</li>
+<li>
+<p>Затисніть <strong>Ctrl</strong>, виділіть два верхні кути та <strong>зелену вісь</strong> і застосуйте <img class="ic" src="icons/symmetric.svg" alt=""><strong>симетрію</strong>.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/h-distance.svg" alt=""><strong>Горизонтальна відстань</strong> задайте довжину верху <strong>11,36 мм</strong>.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/v-distance.svg" alt=""><strong>Вертикальна відстань</strong> задайте висоту <strong>12,72 мм</strong>.</p>
+<blockquote>
+<p>💡 <strong>Перевірка:</strong> ліворуч має з'явитися напис <strong>«Повністю обмежений»</strong>, а ескіз стане зеленим.</p>
+</blockquote>
+</li>
+<li>
+<p>Вийдіть з ескізу кнопкою <img class="ic" src="icons/leave-sketch.svg" alt=""><strong>Закрити</strong>.</p>
+</li>
 </ol>
-<h3 id="2-шия">2. Шия</h3>
-<ol start="7">
-<li>На <strong>верхній грані</strong> створіть ескіз з <img class="ic" src="icons/circle.svg" alt=""><strong>колом</strong> у точці початку координат, діаметр <strong>4,8 мм</strong>.</li>
-<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>5,7 мм</strong>.</li>
+<h3 id="2-обємний-тулуб">2. Об'ємний тулуб</h3>
+<ol start="10">
+<li>Виберіть <img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong>: режим <strong>«Симетрично»</strong>, довжина <strong>7,85 мм</strong>. Натисніть <strong>ОК</strong>.</li>
+<li>Поверніть модель низом до себе й виділіть <strong>нижню грань</strong>.</li>
+<li>Виберіть <img class="ic" src="icons/thickness.svg" alt=""><strong>Товщина</strong>: товщина <strong>1,5 мм</strong>, галочка <strong>«Створити товщину всередину»</strong>. Натисніть <strong>ОК</strong>. Тулуб став порожнистим.</li>
 </ol>
-<h3 id="3-отвори-для-рук">3. Отвори для рук</h3>
-<ol start="9">
-<li>Створіть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> на площині <strong>YZ</strong>. Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром <strong>на зеленій осі</strong>, діаметр <strong>4 мм</strong>, висота центра над віссю X <strong>7,23 мм</strong>.</li>
-<li><img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>: тип <strong>«Через усе»</strong> і галочка <strong>«Симетрично до площини»</strong>. Отвори з'являться одразу з обох боків.</li>
+<h3 id="3-шия">3. Шия</h3>
+<ol start="13">
+<li>Виділіть <strong>верхню грань</strong> і натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong>.</li>
+<li>Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>Коло</strong> з центром у <strong>точці початку координат</strong>, діаметр <strong>4,8 мм</strong>. Закрийте ескіз.</li>
+<li>Виберіть <img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong>, довжина <strong>5,7 мм</strong>. Натисніть <strong>ОК</strong>.</li>
 </ol>
-<h3 id="4-заокруглення-і-здача">4. Заокруглення і здача</h3>
-<ol start="11">
-<li>Виділіть <strong>4 ребра навколо верхньої грані</strong> (плечі) і застосуйте <img class="ic" src="icons/fillet.svg" alt=""><strong>Заокруглення</strong> <strong>0,75 мм</strong>.</li>
+<h3 id="4-отвори-для-рук">4. Отвори для рук</h3>
+<ol start="16">
+<li>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>YZ-площину</strong>.</li>
+<li>Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>Коло</strong> з центром <strong>на зеленій осі</strong>, діаметр <strong>4 мм</strong>.</li>
+<li>Інструментом <img class="ic" src="icons/v-distance.svg" alt=""><strong>Вертикальна відстань</strong> задайте відстань від червоної осі до центра кола <strong>7,23 мм</strong>. Закрийте ескіз.</li>
+<li>Виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>: режим <strong>«Симетрично»</strong>, тип <strong>«Наскрізь»</strong>. Натисніть <strong>ОК</strong>. Отвори з'являться одразу з обох боків.</li>
+</ol>
+<h3 id="5-заокруглення-і-здача">5. Заокруглення і здача</h3>
+<ol start="20">
+<li>Затисніть <strong>Ctrl</strong> і виділіть <strong>4 ребра навколо верхньої грані</strong> (плечі).</li>
+<li>Виберіть <img class="ic" src="icons/fillet.svg" alt=""><strong>Заокруглення</strong>, радіус <strong>0,75 мм</strong>. Натисніть <strong>ОК</strong>.</li>
 <li>Збережіть файл: <img class="ic" src="icons/save.svg" alt=""><strong>Файл → Зберегти як…</strong></li>
 <li>📤 Надішліть файл з роботою в <strong>Google Classroom</strong>.</li>
 </ol>
