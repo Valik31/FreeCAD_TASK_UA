@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проєкт LEGO-чоловічок. Етап 3: Капелюх — Уроки FreeCAD українською</title>
+  <meta name="description" content="Проєкт LEGO-чоловічок. Етап 3: Капелюх: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»),…">
+  <link rel="canonical" href="https://valik31.github.io/FreeCAD_TASK_UA/06-minifig-hat.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#c0392b">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Уроки FreeCAD українською">
+  <meta property="og:title" content="Проєкт LEGO-чоловічок. Етап 3: Капелюх — Уроки FreeCAD українською">
+  <meta property="og:description" content="Проєкт LEGO-чоловічок. Етап 3: Капелюх: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»),…">
+  <meta property="og:url" content="https://valik31.github.io/FreeCAD_TASK_UA/06-minifig-hat.html">
+  <meta property="og:image" content="https://valik31.github.io/FreeCAD_TASK_UA/block2x4-10.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="style.css?v=d3d36d5b">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Проєкт LEGO-чоловічок. Етап 3: Капелюх", "url": "https://valik31.github.io/FreeCAD_TASK_UA/06-minifig-hat.html", "inLanguage": "uk", "description": "Проєкт LEGO-чоловічок. Етап 3: Капелюх: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»),…", "educationalLevel": "Старша школа", "learningResourceType": "Відеоурок та інструкція", "isPartOf": {"@type": "WebSite", "name": "Уроки FreeCAD українською", "url": "https://valik31.github.io/FreeCAD_TASK_UA/"}}</script>
+</head>
+<body class="lesson" data-lesson="06-minifig-hat">
+  <button class="menu-btn" aria-label="Меню">☰</button>
+  <aside class="sidebar">
+    <a class="site-name" href="index.html">FreeCAD: уроки</a>
+    <div class="search">
+      <input type="search" placeholder="Пошук…" aria-label="Пошук по уроках">
+      <div class="search-results"></div>
+    </div>
+    <nav class="sidebar-nav">
+<ul>
+<li><a href="index.html">Головна</a></li>
+<li><strong>Деталі LEGO</strong>
+<ul>
+<li><a href="01-block-1x1.html" data-lesson="01-block-1x1">1. Блок 1×1</a></li>
+<li><a href="02-plate-1x2.html" data-lesson="02-plate-1x2">2. Пластинка 1×2</a></li>
+<li><a href="03-block-2x4.html" data-lesson="03-block-2x4">3. Блок 2×4</a></li>
+</ul>
+</li>
+<li><strong>Проєкт: LEGO-чоловічок</strong>
+<ul>
+<li><a href="04-minifig-head.html" data-lesson="04-minifig-head">Етап 1. Голова</a></li>
+<li><a href="05-minifig-torso.html" data-lesson="05-minifig-torso">Етап 2. Тулуб</a></li>
+<li><a href="06-minifig-hat.html" class="active" data-lesson="06-minifig-hat">Етап 3. Капелюх</a></li>
+</ul>
+</li>
+</ul>
+
+    </nav>
+  </aside>
+  <main class="content">
+    <article class="markdown-section">
+<h1>Проєкт LEGO-чоловічок. Етап 3: Капелюх</h1>
+<p>Третій етап проєкту: моделюємо капелюх, який вдягається на голову LEGO-чоловічка.</p>
+<p><strong>Що навчимося:</strong> малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»), будувати дугу, перетворювати лінію на допоміжну та вирізати порожнину обертанням (інструмент «Проточка»).</p>
+<h2 id="відео">Відео</h2>
+<div class="video">
+  <iframe loading="lazy" title="Відеоурок" src="https://www.youtube.com/embed/FQpCSWq6HqU" allowfullscreen></iframe>
+</div>
+<p class="video-link"><a href="https://youtu.be/FQpCSWq6HqU" target="_blank" rel="noopener">▶ Відкрити відео на YouTube</a></p>
+<h2 id="кроки">Кроки</h2>
+<h3 id="1-профіль-капелюха">1. Профіль капелюха</h3>
+<ol>
+<li>Відкрийте FreeCAD і під час створення нового файлу виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong> (Parametric Body).</li>
+<li>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</li>
+<li>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте <strong>праву половину</strong> профілю капелюха. Почніть у <strong>точці початку координат</strong> і ведіть: праворуч по червоній осі → вгору (край поля) → ліворуч (верх поля) → вгору (стінка капелюха) → ліворуч до <strong>зеленої осі</strong> → вниз по зеленій осі до початку координат.</li>
+<li>Задайте розміри:
+<ul>
+<li><img class="ic" src="icons/h-distance.svg" alt="">ширина низу (від зеленої осі до краю поля) <strong>9,1 мм</strong>;</li>
+<li><img class="ic" src="icons/v-distance.svg" alt="">товщина поля <strong>1,6 мм</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">ширина поля (від краю до стінки) <strong>3,2 мм</strong>;</li>
+<li><img class="ic" src="icons/v-distance.svg" alt="">висота капелюха <strong>9,6 мм</strong>.</li>
+</ul>
+</li>
+</ol>
+<h3 id="2-вигнута-стінка">2. Вигнута стінка</h3>
+<ol start="5">
+<li>
+<p>Виберіть інструмент <img class="ic" src="icons/arc.svg" alt=""><strong>Дуга</strong> (режим «Центр»). Поставте центр праворуч від стінки, а кінці дуги — у <strong>верхній і нижній точках стінки</strong>. Дуга має вигинатися всередину капелюха.</p>
+</li>
+<li>
+<p>Задайте <img class="ic" src="icons/radius.svg" alt=""><strong>радіус дуги 10 мм</strong>.</p>
+</li>
+<li>
+<p>Виділіть пряму лінію стінки й натисніть <img class="ic" src="icons/construction.svg" alt=""><strong>Режим допоміжних ліній</strong>. Лінія стане синьою пунктирною: тепер стінкою капелюха буде дуга.</p>
+<blockquote>
+<p>💡 <strong>Перевірка:</strong> ліворуч має з'явитися напис <strong>«Повністю обмежений»</strong>, а ескіз стане зеленим.</p>
+</blockquote>
+</li>
+<li>
+<p>Вийдіть з ескізу кнопкою <img class="ic" src="icons/leave-sketch.svg" alt=""><strong>Закрити</strong>.</p>
+</li>
+</ol>
+<h3 id="3-обертання">3. Обертання</h3>
+<ol start="9">
+<li>Виділіть ескіз і виберіть <img class="ic" src="icons/revolution.svg" alt=""><strong>Обертатися</strong> (Revolution): тип <strong>«Кут»</strong>, вісь <strong>«Вертикальна вісь ескізу»</strong>, кут <strong>360°</strong>. Натисніть <strong>ОК</strong>. Половина профілю обернеться навколо осі, і вийде капелюх.</li>
+</ol>
+<h3 id="4-порожнина-під-голову">4. Порожнина під голову</h3>
+<ol start="10">
+<li>
+<p>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і знову виберіть <strong>XZ-площину</strong>.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте профіль порожнини (права половина голови з шипом). Почніть <strong>на зеленій осі вище червоної</strong>: праворуч → вниз (шип) → праворуч → вниз (голова), нижче від капелюха → ліворуч до зеленої осі → вгору до початку.</p>
+</li>
+<li>
+<p>Задайте розміри:</p>
+<ul>
+<li><img class="ic" src="icons/v-distance.svg" alt="">від червоної осі до верхньої точки <strong>2,8 мм</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">ширина шипа <strong>2,4 мм</strong>, <img class="ic" src="icons/v-distance.svg" alt="">висота шипа <strong>1,7 мм</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">ширина голови (від зеленої осі) <strong>5,1 мм</strong>, <img class="ic" src="icons/v-distance.svg" alt="">висота <strong>8,5 мм</strong>.</li>
+</ul>
+<p>Ескіз має стати <strong>«Повністю обмежений»</strong>. Закрийте ескіз.</p>
+</li>
+<li>
+<p>Виділіть ескіз і виберіть <img class="ic" src="icons/groove.svg" alt=""><strong>Проточка</strong> (Groove): тип <strong>«Кут»</strong>, вісь <strong>«Вертикальна вісь ескізу»</strong>, кут <strong>360°</strong>. Натисніть <strong>ОК</strong>. Знизу в капелюсі з'явиться отвір під голову.</p>
+</li>
+</ol>
+<h3 id="5-заокруглення-і-здача">5. Заокруглення і здача</h3>
+<ol start="14">
+<li>Затисніть <strong>Ctrl</strong> і виділіть <strong>3 ребра</strong>: верхнє ребро капелюха та верхнє й нижнє ребра на краю поля.</li>
+<li>Виберіть <img class="ic" src="icons/fillet.svg" alt=""><strong>Заокруглення</strong>, радіус <strong>0,5 мм</strong>. Натисніть <strong>ОК</strong>.</li>
+<li>Збережіть файл: <img class="ic" src="icons/save.svg" alt=""><strong>Файл → Зберегти як…</strong></li>
+<li>📤 Надішліть файл з роботою в <strong>Google Classroom</strong>.</li>
+</ol>
+<div class="task">
+<p><strong>Завдання.</strong> Змоделюйте капелюх LEGO-чоловічка і збережіть файл з назвою<br>
+<code>Lego Капелюх Прізвище Клас.FCStd</code><br><br>
+📤 <strong>Надішліть файл з роботою в Google Classroom.</strong></p>
+</div>
+
+<div class="done-box">
+  <button class="done-btn">Позначити як виконане</button>
+  <div class="done-hint">Позначка зберігається в цьому браузері</div>
+</div>
+    </article>
+<nav class="pager">
+<a class="prev" href="05-minifig-torso.html"><small>← Попередній</small>Етап 2. Тулуб</a>
+</nav>
+  </main>
+  <script src="search-index.js?v=d3d36d5b"></script>
+  <script src="site.js?v=d3d36d5b"></script>
+</body>
+</html>
