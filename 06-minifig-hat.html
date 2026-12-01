@@ -16,7 +16,7 @@
   <meta property="og:title" content="Проєкт LEGO-чоловічок. Етап 3: Капелюх — Уроки FreeCAD українською">
   <meta property="og:description" content="Проєкт LEGO-чоловічок. Етап 3: Капелюх: відеоурок і покрокова інструкція FreeCAD українською. Навчимося малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»),…">
   <meta property="og:url" content="https://valik31.github.io/FreeCAD_TASK_UA/06-minifig-hat.html">
-  <meta property="og:image" content="https://valik31.github.io/FreeCAD_TASK_UA/block2x4-10.jpg">
+  <meta property="og:image" content="https://valik31.github.io/FreeCAD_TASK_UA/minifig-hat.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,6 +56,7 @@
   <main class="content">
     <article class="markdown-section">
 <h1>Проєкт LEGO-чоловічок. Етап 3: Капелюх</h1>
+<img loading="lazy" class="preview" src="minifig-hat.jpg" alt="Готовий капелюх LEGO-чоловічка">
 <p>Третій етап проєкту: моделюємо капелюх, який вдягається на голову LEGO-чоловічка.</p>
 <p><strong>Що навчимося:</strong> малювати половину профілю деталі й обертати її навколо осі (інструмент «Обертатися»), будувати дугу, перетворювати лінію на допоміжну та вирізати порожнину обертанням (інструмент «Проточка»).</p>
 <h2 id="відео">Відео</h2>
@@ -66,16 +67,25 @@
 <h2 id="кроки">Кроки</h2>
 <h3 id="1-профіль-капелюха">1. Профіль капелюха</h3>
 <ol>
-<li>Відкрийте FreeCAD і під час створення нового файлу виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong> (Parametric Body).</li>
-<li>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</li>
-<li>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте <strong>праву половину</strong> профілю капелюха. Почніть у <strong>точці початку координат</strong> і ведіть: праворуч по червоній осі → вгору (край поля) → ліворуч (верх поля) → вгору (стінка капелюха) → ліворуч до <strong>зеленої осі</strong> → вниз по зеленій осі до початку координат.</li>
-<li>Задайте розміри:
+<li>
+<p>Відкрийте FreeCAD і під час створення нового файлу виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong> (Parametric Body).</p>
+</li>
+<li>
+<p>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте <strong>праву половину</strong> профілю капелюха. Почніть у <strong>точці початку координат</strong> і ведіть: праворуч по червоній осі → вгору (край поля) → ліворуч (верх поля) → вгору (стінка капелюха) → ліворуч до <strong>зеленої осі</strong> → вниз по зеленій осі до початку координат.</p>
+</li>
+<li>
+<p>Задайте розміри:</p>
 <ul>
 <li><img class="ic" src="icons/h-distance.svg" alt="">ширина низу (від зеленої осі до краю поля) <strong>9,1 мм</strong>;</li>
 <li><img class="ic" src="icons/v-distance.svg" alt="">товщина поля <strong>1,6 мм</strong>;</li>
 <li><img class="ic" src="icons/h-distance.svg" alt="">ширина поля (від краю до стінки) <strong>3,2 мм</strong>;</li>
 <li><img class="ic" src="icons/v-distance.svg" alt="">висота капелюха <strong>9,6 мм</strong>.</li>
 </ul>
+<p><img loading="lazy" src="hat-sketch-profile.jpg" alt="Ескіз профілю капелюха з розмірами" /></p>
+<p><em>Так виглядатиме ескіз після кроку 7: дугу R10 малюємо далі.</em></p>
 </li>
 </ol>
 <h3 id="2-вигнута-стінка">2. Вигнута стінка</h3>
@@ -115,6 +125,7 @@
 <li><img class="ic" src="icons/h-distance.svg" alt="">ширина шипа <strong>2,4 мм</strong>, <img class="ic" src="icons/v-distance.svg" alt="">висота шипа <strong>1,7 мм</strong>;</li>
 <li><img class="ic" src="icons/h-distance.svg" alt="">ширина голови (від зеленої осі) <strong>5,1 мм</strong>, <img class="ic" src="icons/v-distance.svg" alt="">висота <strong>8,5 мм</strong>.</li>
 </ul>
+<p><img loading="lazy" src="hat-sketch-cavity.jpg" alt="Ескіз порожнини під голову з розмірами" /></p>
 <p>Ескіз має стати <strong>«Повністю обмежений»</strong>. Закрийте ескіз.</p>
 </li>
 <li>

@@ -49,7 +49,7 @@
     <b>Етап 2</b><br>Тулуб
   </a>
   <a href="06-minifig-hat.html">
-    <div class="card-emoji">🎩</div>
+    <img src="minifig-hat.jpg" alt="Капелюх LEGO-чоловічка">
     <b>Етап 3</b><br>Капелюх
   </a>
 </div>
