@@ -79,6 +79,7 @@ a:hover { text-decoration: underline; }
 .markdown-section li > ul { margin: .3em 0; }
 .markdown-section img { max-width: 100%; border-radius: 6px; }
 .markdown-section li > p > img, .markdown-section p > img:only-child { margin: .5em 0; }
+.markdown-section li img:not(.ic) { max-width: min(100%, 560px); }
 .markdown-section code {
   background: #f8f8f8; color: #e96900; padding: 2px 6px; border-radius: 3px;
   font-size: .9em; font-family: Consolas, Menlo, monospace;

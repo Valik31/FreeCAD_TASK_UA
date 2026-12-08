@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap">
-  <link rel="stylesheet" href="style.css?v=d3d36d5b">
+  <link rel="stylesheet" href="style.css?v=a4a96f68">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Проєкт LEGO-чоловічок. Етап 4: Пояс (талія)", "url": "https://valik31.github.io/FreeCAD_TASK_UA/07-minifig-hips.html", "inLanguage": "uk", "description": "Проєкт LEGO-чоловічок. Етап 4: Пояс (талія): відеоурок і покрокова інструкція FreeCAD українською. Навчимося поєднувати в ескізі прямокутник і коло та обрізати зайве інструментом «Обрізати ребро»,…", "educationalLevel": "Старша школа", "learningResourceType": "Відеоурок та інструкція", "isPartOf": {"@type": "WebSite", "name": "Уроки FreeCAD українською", "url": "https://valik31.github.io/FreeCAD_TASK_UA/"}}</script>
 </head>
 <body class="lesson" data-lesson="07-minifig-hips">
@@ -94,6 +94,7 @@
 <li>по <strong>верхній частині кола всередині прямокутника</strong>.</li>
 </ul>
 <p>Вийде одна суцільна фігура: прямокутник зверху і коло знизу.</p>
+<p><img loading="lazy" src="hips-sketch-base.jpg" alt="Ескіз основи пояса з розмірами" /></p>
 <blockquote>
 <p>💡 <strong>Перевірка:</strong> ескіз має стати <strong>«Повністю обмежений»</strong>.</p>
 </blockquote>
@@ -104,18 +105,32 @@
 </ol>
 <h3 id="2-вісь-для-ніг">2. Вісь для ніг</h3>
 <ol start="8">
-<li>Виділіть <strong>праву бічну грань</strong> деталі й натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong>. Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>7 мм</strong>. Закрийте ескіз.</li>
-<li>Виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>, глибина <strong>6,3 мм</strong>. Натисніть <strong>ОК</strong>. Збоку зникне частина круглого низу, а посередині залишиться диск.</li>
-<li>Виділіть <strong>круглу грань диска</strong> у вирізі й створіть на ній ескіз: <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>2,36 мм</strong>.</li>
-<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>2,5 мм</strong>. Це вісь.</li>
-<li>Виділіть <strong>торець осі</strong> й створіть на ньому ескіз:
+<li>
+<p>Виділіть <strong>праву бічну грань</strong> деталі й натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong>. Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>7 мм</strong>. Закрийте ескіз.</p>
+<p><img loading="lazy" src="hips-sketch-pocket.jpg" alt="Ескіз кола Ø7 на бічній грані" /></p>
+</li>
+<li>
+<p>Виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>, глибина <strong>6,3 мм</strong>. Натисніть <strong>ОК</strong>. Збоку зникне частина круглого низу, а посередині залишиться диск.</p>
+</li>
+<li>
+<p>Виділіть <strong>круглу грань диска</strong> у вирізі й створіть на ній ескіз: <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>2,36 мм</strong>.</p>
+<p><img loading="lazy" src="hips-sketch-pin.jpg" alt="Ескіз осі Ø2,36" /></p>
+</li>
+<li>
+<p><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>2,5 мм</strong>. Це вісь.</p>
+</li>
+<li>
+<p>Виділіть <strong>торець осі</strong> й створіть на ньому ескіз:</p>
 <ul>
 <li><img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>2,2 мм</strong>;</li>
 <li>горизонтальна <img class="ic" src="icons/line.svg" alt=""><strong>лінія</strong> через коло над центром, <img class="ic" src="icons/v-distance.svg" alt="">на відстані <strong>0,8 мм</strong> від червоної осі;</li>
 <li><img class="ic" src="icons/trim.svg" alt=""><strong>Обрізати ребро</strong>: приберіть <strong>верхню частину кола над лінією</strong> і кінці лінії, що виходять за коло.</li>
 </ul>
+<p><img loading="lazy" src="hips-sketch-pin-end.jpg" alt="Ескіз кінця осі з лінією на 0,8 мм" /></p>
 </li>
-<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>0,4 мм</strong>.</li>
+<li>
+<p><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>0,4 мм</strong>.</p>
+</li>
 </ol>
 <h3 id="3-стовпчик-зверху">3. Стовпчик зверху</h3>
 <ol start="14">
@@ -146,6 +161,7 @@
 <li>вертикальна <img class="ic" src="icons/line.svg" alt=""><strong>лінія</strong> через коло праворуч від центра, <img class="ic" src="icons/h-distance.svg" alt="">на відстані <strong>1 мм</strong> від центра;</li>
 <li><img class="ic" src="icons/trim.svg" alt=""><strong>Обрізати ребро</strong>: приберіть <strong>праву частину кола</strong> за лінією і кінці лінії, що виходять за коло.</li>
 </ul>
+<p><img loading="lazy" src="hips-sketch-post.jpg" alt="Ескіз стовпчика з D-отвором" /></p>
 <blockquote>
 <p>💡 <strong>Перевірка:</strong> ескіз має стати <strong>«Повністю обмежений»</strong>.</p>
 </blockquote>
@@ -157,17 +173,27 @@
 <h3 id="4-скіс-стовпчика">4. Скіс стовпчика</h3>
 <p>Зовнішня стінка стовпчика має бути похилою, як стінка тулуба, щоб пояс щільно входив у тулуб.</p>
 <ol start="21">
-<li>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</li>
-<li>Увімкніть <img class="ic" src="icons/external.svg" alt=""><strong>Зовнішню геометрію</strong> й клацніть по <strong>зовнішньому вертикальному ребру стовпчика</strong>. У ескізі з'явиться фіолетова лінія.</li>
-<li>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте чотирикутник: почніть у <strong>нижній точці фіолетової лінії</strong> → праворуч → вгору → ліворуч → похило вниз до початку.</li>
-<li>Задайте розміри:
+<li>
+<p>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</p>
+</li>
+<li>
+<p>Увімкніть <img class="ic" src="icons/external.svg" alt=""><strong>Зовнішню геометрію</strong> й клацніть по <strong>зовнішньому вертикальному ребру стовпчика</strong>. У ескізі з'явиться фіолетова лінія.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте чотирикутник: почніть у <strong>нижній точці фіолетової лінії</strong> → праворуч → вгору → ліворуч → похило вниз до початку.</p>
+</li>
+<li>
+<p>Задайте розміри:</p>
 <ul>
 <li><img class="ic" src="icons/h-distance.svg" alt="">нижня сторона <strong>2 мм</strong>;</li>
 <li><img class="ic" src="icons/v-distance.svg" alt="">висота <strong>5 мм</strong>;</li>
 <li><img class="ic" src="icons/angle.svg" alt="">кут між похилою стороною та червоною віссю <strong>80,92°</strong>.</li>
 </ul>
+<p><img loading="lazy" src="hips-sketch-bevel.jpg" alt="Ескіз скосу з кутом 80,92°" /></p>
 </li>
-<li>Закрийте ескіз і виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>: режим <strong>«Симетрично»</strong>, довжина <strong>5 мм</strong>. Натисніть <strong>ОК</strong>.</li>
+<li>
+<p>Закрийте ескіз і виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>: режим <strong>«Симетрично»</strong>, довжина <strong>5 мм</strong>. Натисніть <strong>ОК</strong>.</p>
+</li>
 </ol>
 <h3 id="5-дзеркальне-відображення">5. Дзеркальне відображення</h3>
 <ol start="26">
@@ -195,7 +221,7 @@
 <a class="prev" href="06-minifig-hat.html"><small>← Попередній</small>Етап 3. Капелюх</a>
 </nav>
   </main>
-  <script src="search-index.js?v=d3d36d5b"></script>
-  <script src="site.js?v=d3d36d5b"></script>
+  <script src="search-index.js?v=a4a96f68"></script>
+  <script src="site.js?v=a4a96f68"></script>
 </body>
 </html>
