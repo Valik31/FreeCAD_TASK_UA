@@ -54,6 +54,6 @@
   </a>
   <a href="07-minifig-hips.html">
     <div class="card-emoji">🩳</div>
-    <b>Етап 4</b><br>Стегна
+    <b>Етап 4</b><br>Пояс (талія)
   </a>
 </div>
