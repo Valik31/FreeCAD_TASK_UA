@@ -7,3 +7,4 @@
   - [Етап 1. Голова](04-minifig-head.md)
   - [Етап 2. Тулуб](05-minifig-torso.md)
   - [Етап 3. Капелюх](06-minifig-hat.md)
+  - [Етап 4. Стегна](07-minifig-hips.md)

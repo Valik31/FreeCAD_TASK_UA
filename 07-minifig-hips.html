@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проєкт LEGO-чоловічок. Етап 4: Стегна — Уроки FreeCAD українською</title>
+  <meta name="description" content="Проєкт LEGO-чоловічок. Етап 4: Стегна: відеоурок і покрокова інструкція FreeCAD українською. Навчимося поєднувати в одному ескізі дугу та ламану, вирізати й видавлювати на гранях деталі, малювати…">
+  <link rel="canonical" href="https://valik31.github.io/FreeCAD_TASK_UA/07-minifig-hips.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#c0392b">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="Уроки FreeCAD українською">
+  <meta property="og:title" content="Проєкт LEGO-чоловічок. Етап 4: Стегна — Уроки FreeCAD українською">
+  <meta property="og:description" content="Проєкт LEGO-чоловічок. Етап 4: Стегна: відеоурок і покрокова інструкція FreeCAD українською. Навчимося поєднувати в одному ескізі дугу та ламану, вирізати й видавлювати на гранях деталі, малювати…">
+  <meta property="og:url" content="https://valik31.github.io/FreeCAD_TASK_UA/07-minifig-hips.html">
+  <meta property="og:image" content="https://valik31.github.io/FreeCAD_TASK_UA/block2x4-10.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&display=swap">
+  <link rel="stylesheet" href="style.css?v=d3d36d5b">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Проєкт LEGO-чоловічок. Етап 4: Стегна", "url": "https://valik31.github.io/FreeCAD_TASK_UA/07-minifig-hips.html", "inLanguage": "uk", "description": "Проєкт LEGO-чоловічок. Етап 4: Стегна: відеоурок і покрокова інструкція FreeCAD українською. Навчимося поєднувати в одному ескізі дугу та ламану, вирізати й видавлювати на гранях деталі, малювати…", "educationalLevel": "Старша школа", "learningResourceType": "Відеоурок та інструкція", "isPartOf": {"@type": "WebSite", "name": "Уроки FreeCAD українською", "url": "https://valik31.github.io/FreeCAD_TASK_UA/"}}</script>
+</head>
+<body class="lesson" data-lesson="07-minifig-hips">
+  <button class="menu-btn" aria-label="Меню">☰</button>
+  <aside class="sidebar">
+    <a class="site-name" href="index.html">FreeCAD: уроки</a>
+    <div class="search">
+      <input type="search" placeholder="Пошук…" aria-label="Пошук по уроках">
+      <div class="search-results"></div>
+    </div>
+    <nav class="sidebar-nav">
+<ul>
+<li><a href="index.html">Головна</a></li>
+<li><strong>Деталі LEGO</strong>
+<ul>
+<li><a href="01-block-1x1.html" data-lesson="01-block-1x1">1. Блок 1×1</a></li>
+<li><a href="02-plate-1x2.html" data-lesson="02-plate-1x2">2. Пластинка 1×2</a></li>
+<li><a href="03-block-2x4.html" data-lesson="03-block-2x4">3. Блок 2×4</a></li>
+</ul>
+</li>
+<li><strong>Проєкт: LEGO-чоловічок</strong>
+<ul>
+<li><a href="04-minifig-head.html" data-lesson="04-minifig-head">Етап 1. Голова</a></li>
+<li><a href="05-minifig-torso.html" data-lesson="05-minifig-torso">Етап 2. Тулуб</a></li>
+<li><a href="06-minifig-hat.html" data-lesson="06-minifig-hat">Етап 3. Капелюх</a></li>
+<li><a href="07-minifig-hips.html" class="active" data-lesson="07-minifig-hips">Етап 4. Стегна</a></li>
+</ul>
+</li>
+</ul>
+
+    </nav>
+  </aside>
+  <main class="content">
+    <article class="markdown-section">
+<h1>Проєкт LEGO-чоловічок. Етап 4: Стегна</h1>
+<p>Четвертий етап проєкту: моделюємо стегна (низ тулуба). Зверху на них є два стовпчики, які вставляються в тулуб, а з боків — вісь, на яку потім кріпляться ноги.</p>
+<p><strong>Що навчимося:</strong> поєднувати в одному ескізі дугу та ламану, вирізати й видавлювати на гранях деталі, малювати прямокутник із заокругленими кутами, задавати кут і віддзеркалювати одразу кілька елементів.</p>
+<h2 id="відео">Відео</h2>
+<div class="video-placeholder">🎬 Відео скоро з'явиться</div>
+<h2 id="кроки">Кроки</h2>
+<h3 id="1-основа-стегон">1. Основа стегон</h3>
+<ol>
+<li>
+<p>Відкрийте FreeCAD і під час створення нового файлу виберіть <img class="ic" src="icons/body.svg" alt=""><strong>Параметричне тіло</strong> (Parametric Body).</p>
+</li>
+<li>
+<p>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>YZ-площину</strong>.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/arc.svg" alt=""><strong>Дуга</strong> (режим «Центр») намалюйте велику дугу з центром у <strong>точці початку координат</strong>: майже повне коло, відкрите зверху.</p>
+</li>
+<li>
+<p>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> з'єднайте кінці дуги «шапочкою»: від лівого кінця дуги — ліворуч, вгору, праворуч через верх, вниз і ліворуч до правого кінця дуги. Ці дві маленькі горизонтальні сходинки мають бути на одній висоті.</p>
+</li>
+<li>
+<p>Задайте розміри та обмеження:</p>
+<ul>
+<li><img class="ic" src="icons/diameter.svg" alt="">діаметр дуги <strong>7 мм</strong>;</li>
+<li><img class="ic" src="icons/symmetric.svg" alt=""><strong>симетрія</strong> двох бічних сторін відносно <strong>зеленої осі</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">ширина верху <strong>7,8 мм</strong>;</li>
+<li><img class="ic" src="icons/v-distance.svg" alt="">висота бічних сторін <strong>2,18 мм</strong>;</li>
+<li><img class="ic" src="icons/v-distance.svg" alt="">відстань від червоної осі до верхньої лінії <strong>4,78 мм</strong>.</li>
+</ul>
+<blockquote>
+<p>💡 <strong>Перевірка:</strong> ескіз має стати <strong>«Повністю обмежений»</strong>.</p>
+</blockquote>
+</li>
+<li>
+<p>Закрийте ескіз і виберіть <img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong>: режим <strong>«Симетрично»</strong>, довжина <strong>14,2 мм</strong>. Натисніть <strong>ОК</strong>.</p>
+</li>
+</ol>
+<h3 id="2-вісь-для-ніг">2. Вісь для ніг</h3>
+<ol start="7">
+<li>Виділіть <strong>праву бічну грань</strong> деталі й натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong>. Намалюйте <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>7 мм</strong>. Закрийте ескіз.</li>
+<li>Виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>, глибина <strong>6,3 мм</strong>. Натисніть <strong>ОК</strong>. Збоку зникне частина круглого низу, а посередині залишиться тонкий диск.</li>
+<li>Виділіть <strong>круглу грань диска</strong>, що з'явилася у вирізі, і створіть на ній ескіз: <img class="ic" src="icons/circle.svg" alt=""><strong>коло</strong> з центром у точці початку координат, діаметр <strong>2,36 мм</strong>.</li>
+<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>2,5 мм</strong>. Це вісь.</li>
+<li>Виділіть <strong>торець осі</strong> й створіть на ньому ескіз: <img class="ic" src="icons/arc.svg" alt=""><strong>дуга</strong> з центром у точці початку координат, діаметр <strong>2,2 мм</strong>, її кінці з'єднайте горизонтальною <img class="ic" src="icons/line.svg" alt=""><strong>лінією</strong> над центром. Відстань від червоної осі до лінії <strong>0,8 мм</strong>. Вийде коло зі зрізаним верхом.</li>
+<li><img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>0,4 мм</strong>.</li>
+</ol>
+<h3 id="3-стовпчик-зверху">3. Стовпчик зверху</h3>
+<ol start="13">
+<li>Виділіть <strong>верхню грань</strong> деталі й натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong>.</li>
+<li>Інструментом <img class="ic" src="icons/rounded-rect.svg" alt=""><strong>Прямокутник із заокругленими кутами</strong> намалюйте квадрат праворуч від зеленої осі:
+<ul>
+<li><img class="ic" src="icons/h-distance.svg" alt="">сторона <strong>4,85 мм</strong> <img class="ic" src="icons/v-distance.svg" alt="">× <strong>4,85 мм</strong>, <img class="ic" src="icons/radius.svg" alt="">радіус кутів <strong>1,2 мм</strong>;</li>
+<li><img class="ic" src="icons/symmetric.svg" alt=""><strong>симетрично</strong> відносно <strong>червоної осі</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">відстань від зеленої осі до лівої сторони <strong>1,39 мм</strong>.</li>
+</ul>
+</li>
+<li>Усередині квадрата намалюйте отвір у формі літери D: <img class="ic" src="icons/arc.svg" alt=""><strong>дуга</strong> з центром на <strong>червоній осі</strong>, діаметр <strong>2,88 мм</strong>, кінці з'єднайте вертикальною <img class="ic" src="icons/line.svg" alt=""><strong>лінією</strong> праворуч від центра.
+<ul>
+<li><img class="ic" src="icons/h-distance.svg" alt="">від лівої сторони квадрата до центра дуги <strong>2,42 мм</strong>;</li>
+<li><img class="ic" src="icons/h-distance.svg" alt="">від центра дуги до вертикальної лінії <strong>1 мм</strong>.</li>
+</ul>
+</li>
+<li>Закрийте ескіз і виберіть <img class="ic" src="icons/pad.svg" alt=""><strong>Видавлювання</strong> на <strong>4 мм</strong>. Вийде стовпчик з отвором.</li>
+</ol>
+<h3 id="4-скіс-стовпчика">4. Скіс стовпчика</h3>
+<p>Зовнішня стінка стовпчика має бути похилою, як стінка тулуба, щоб стегна щільно входили в тулуб.</p>
+<ol start="17">
+<li>Натисніть <img class="ic" src="icons/new-sketch.svg" alt=""><strong>Новий ескіз</strong> і виберіть <strong>XZ-площину</strong>.</li>
+<li>Інструментом <img class="ic" src="icons/polyline.svg" alt=""><strong>Ламана</strong> намалюйте чотирикутник біля зовнішньої стінки стовпчика. Почніть у <strong>зовнішньому нижньому куті стовпчика</strong> (на верхній грані деталі): праворуч → вгору → ліворуч → похило вниз до початку.</li>
+<li>Задайте розміри:
+<ul>
+<li><img class="ic" src="icons/h-distance.svg" alt="">нижня сторона <strong>2 мм</strong>;</li>
+<li><img class="ic" src="icons/v-distance.svg" alt="">висота <strong>5 мм</strong>;</li>
+<li><img class="ic" src="icons/angle.svg" alt="">кут між похилою стороною та червоною віссю <strong>80,92°</strong>;</li>
+<li>щоб початок точно збігся з кутом стовпчика: <img class="ic" src="icons/h-distance.svg" alt="">від зеленої осі <strong>6,24 мм</strong>, <img class="ic" src="icons/v-distance.svg" alt="">від червоної осі <strong>4,78 мм</strong>.</li>
+</ul>
+</li>
+<li>Закрийте ескіз і виберіть <img class="ic" src="icons/pocket.svg" alt=""><strong>Виріз</strong>: режим <strong>«Симетрично»</strong>, глибина <strong>5 мм</strong>. Натисніть <strong>ОК</strong>.</li>
+</ol>
+<h3 id="5-дзеркальне-відображення">5. Дзеркальне відображення</h3>
+<ol start="21">
+<li>Затисніть <strong>Ctrl</strong> і виділіть у дереві моделі п'ять елементів: <strong>Pocket, Pad001, Pad002, Pad003, Pocket001</strong>.</li>
+<li>Виберіть <img class="ic" src="icons/mirrored.svg" alt=""><strong>Дзеркальне відображення</strong>. Площина — <strong>YZ</strong> (у списку може називатися <strong>«Вертикальна вісь ескізу»</strong>). Натисніть <strong>ОК</strong>. Вісь і стовпчик з'являться і з лівого боку.</li>
+</ol>
+<h3 id="6-здача">6. Здача</h3>
+<ol start="23">
+<li>Збережіть файл: <img class="ic" src="icons/save.svg" alt=""><strong>Файл → Зберегти як…</strong></li>
+<li>📤 Надішліть файл з роботою в <strong>Google Classroom</strong>.</li>
+</ol>
+<div class="task">
+<p><strong>Завдання.</strong> Змоделюйте стегна LEGO-чоловічка і збережіть файл з назвою<br>
+<code>Lego Стегна Прізвище Клас.FCStd</code><br><br>
+📤 <strong>Надішліть файл з роботою в Google Classroom.</strong></p>
+</div>
+
+<div class="done-box">
+  <button class="done-btn">Позначити як виконане</button>
+  <div class="done-hint">Позначка зберігається в цьому браузері</div>
+</div>
+    </article>
+<nav class="pager">
+<a class="prev" href="06-minifig-hat.html"><small>← Попередній</small>Етап 3. Капелюх</a>
+</nav>
+  </main>
+  <script src="search-index.js?v=d3d36d5b"></script>
+  <script src="site.js?v=d3d36d5b"></script>
+</body>
+</html>

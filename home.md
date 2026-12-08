@@ -52,4 +52,8 @@
     <img src="minifig-hat.jpg" alt="Капелюх LEGO-чоловічка">
     <b>Етап 3</b><br>Капелюх
   </a>
+  <a href="07-minifig-hips.html">
+    <div class="card-emoji">🩳</div>
+    <b>Етап 4</b><br>Стегна
+  </a>
 </div>
