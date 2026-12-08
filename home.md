@@ -53,7 +53,7 @@
     <b>Етап 3</b><br>Капелюх
   </a>
   <a href="07-minifig-hips.html">
-    <div class="card-emoji">🩳</div>
+    <img src="minifig-hips.jpg" alt="Пояс LEGO-чоловічка">
     <b>Етап 4</b><br>Пояс (талія)
   </a>
 </div>
